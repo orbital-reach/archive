@@ -16,7 +16,7 @@ own folder: [network](../network/).
 
 | File | What it shows | Kept up to date in |
 |---|---|---|
-| [power-distribution.svg](enclosure-power/2026-12-06-power-distribution.svg) | Power from the wall, through the relay that the emergency stop cuts, to the surge protector in the enclosure; the router and the three smart plugs on it, and what each plug powers | the manual, [Power and Network](https://orbital-reach.github.io/manual/hardware/power-and-network.html) |
+| [power-distribution.svg](enclosure-power/2026-12-09-power-distribution.svg) | Power from the wall, through the relay that the emergency stop cuts, to the surge protector in the enclosure; the router and the three smart plugs on it, and what each plug powers | the manual, [Power and Network](https://orbital-reach.github.io/manual/hardware/power-and-network.html) |
 | [control-station.svg](enclosure-power/2026-12-06-control-station.svg) | The student desk: its two surge protectors, the station computer and every cable into it, the control panel's two supplies | the same page |
 
 ## Control Panel
@@ -43,7 +43,7 @@ own folder: [network](../network/).
 | File | What it shows | Kept up to date in |
 |---|---|---|
 | [arm-cords.svg](arm/2026-12-01-arm-cords.svg) | What plugs into the arm's base, and into its USB strip | the manual, [Arm Cords](https://orbital-reach.github.io/manual/hardware/arm-cords.html) |
-| [flashlight-board-wiring.svg](arm/2026-12-06-flashlight-board-wiring.svg) | The flashlight board (an ESP32): the flashlight, the door switch, the motion sensor and the magnet's driver | the manual, [Flashlight Board Wiring](https://orbital-reach.github.io/manual/hardware/flashlight-board-wiring.html) |
+| [flashlight-board-wiring.svg](arm/2026-12-09-flashlight-board-wiring.svg) | The flashlight board (an ESP32): the flashlight, the door switch, the motion sensor and the magnet's driver | the manual, [Flashlight Board Wiring](https://orbital-reach.github.io/manual/hardware/flashlight-board-wiring.html) |
 | [flashlight-switch.svg](arm/2026-12-06-flashlight-switch.svg) | The transistor that switches the flashlight | the same page |
 | [end-plate](arm/end-plate/) | The 3D printed plate on the arm's end, from the team's SolidWorks files: assembled, taken apart, with the lidar, with the magnet, and from above and each side | the manual, [Arm End Plate](https://orbital-reach.github.io/manual/hardware/arm-end.html); drawn by the code repository's `scripts/arm_end_drawings.py` |
 
@@ -55,17 +55,3 @@ own folder: [network](../network/).
 | [control-panel-computer.svg](computers/2026-12-09-control-panel-computer.svg) | The control panel's computer (a Raspberry Pi 3 B+) from above, each socket and its cord | the manual, [Control Panel Computer Replacement](https://orbital-reach.github.io/manual/maintain/replace-the-panel-computer.html) |
 | [station-computer-sockets.svg](computers/2026-12-09-station-computer-sockets.svg) | The station computer's sockets by shape, each with its cord | the manual, [Station Computer Replacement](https://orbital-reach.github.io/manual/maintain/replace-the-station-computer.html) |
 | [game-controller.svg](game-controller/2026-12-09-game-controller.svg) | The game controller (a Logitech F310), each part named | the manual, [Arm Controls](https://orbital-reach.github.io/manual/operate/control-the-arm.html) |
-
-## Not Drawn Yet
-
-Nobody has drawn these, and the notes do not hold enough to draw them
-from:
-
-- **The emergency stop's circuit**: how the stop button is wired to the
-  relay, and what the relay is. The notes say only that the relay is
-  "wired to the emergency stop".
-- **Where each part sits in the enclosure**, with the enclosure's real
-  inside measurements.
-- **How the enclosure was made and put together.**
-- **What powers the enclosure's two cooling fans** (drawn dashed, "to
-  check", in the power drawing).
