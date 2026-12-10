@@ -13,6 +13,8 @@ exhibit's programs are in
 
 | Folder | What it holds |
 |---|---|
+| [diagrams](diagrams/) | Every drawing of how the exhibit is wired, powered and laid out: the enclosure's power, the control panel's schematic and the circuit board drawn for it, the room lights, the arm, the computers' sockets |
+| [network](network/) | The exhibit's network: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
 | [reports](reports/) | Reports and presentations written while the exhibit was designed and built |
 | [fabrication](fabrication/) | How the enclosure and other parts were built and put together: assembly steps, drawings, cut lists, parts lists |
 | [cad](cad/) | The original CAD files (SolidWorks, STEP) for what the manual does not offer, such as the enclosure |
