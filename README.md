@@ -16,6 +16,7 @@ exhibit's programs are in
 | [diagrams](diagrams/) | Every drawing of how the exhibit is wired, powered and laid out: the enclosure's power, the control panel's schematic and the circuit board drawn for it, the room lights, the arm, the computers' sockets |
 | [network](network/) | The exhibit's network: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
 | [reports](reports/) | Reports and presentations written while the exhibit was designed and built |
+| [guides](guides/) | The guides the team wrote for teachers at the end of the project, as they were handed over: payloads, backdrop posters, the enclosure, the control panel, and the catalog of 3D printed parts |
 | [fabrication](fabrication/) | How the enclosure and other parts were built and put together: assembly steps, drawings, cut lists, parts lists |
 | [cad](cad/) | The original CAD files (SolidWorks, STEP) for what the manual does not offer, such as the enclosure |
 | [media](media/) | Photos and videos of the build |
