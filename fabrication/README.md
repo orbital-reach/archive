@@ -30,6 +30,20 @@ to the cutter at 100%.
 | `7_3d_model` | The whole box as a 22-part model (`.step`, in millimetres), a SolidWorks macro that rebuilds its parts and assembly (`.bas`), a picture, and a `README.txt` saying which sizes are exact and which were estimated from a photo |
 | `8_parts_list` | The panel's controls, with prices and where they were bought (`.xlsx`). Five of its links (the key switch, the toggles and their covers, the lit buttons and the indicator lights) are not the ones in the purchase log below, which holds what was bought |
 
+## Drawings
+
+| File | What it is |
+|---|---|
+| [2026-12-11-control-panel-mechanical-drawings.pdf](2026-12-11-control-panel-mechanical-drawings.pdf) | The control panel's box, in five sheets: the whole box with its parts list; the panel's top, with a table giving every hole's place and size; the walls, with the fan's opening; the clear cover, with a table of its cut-outs; and the inside, with the rails, circuit boards and computer shelf. In inches |
+| [2026-12-11-enclosure-frame-drawing.png](2026-12-11-enclosure-frame-drawing.png) | The enclosure's aluminium frame, from the front, the side and above, with the spacing of its crossbars. A picture of `Frame.SLDDRW` in [cad/2026-12-11-enclosure](../cad/2026-12-11-enclosure/). In inches |
+| [2026-12-11-enclosure-lid-drawing.png](2026-12-11-enclosure-lid-drawing.png) | The enclosure's lid, with its size and its one round hole. A picture of `Lid.SLDDRW`, beside the frame's. In inches |
+
+All three came in the team's *Draft Submission Documentation* when it was downloaded again on 2026-12-11, and were made that day.
+
+**A correction to the control panel's drawings:** on sheet 2, note 2 says holes 39 and 40 are drilled after cutting, 3/16 in. In that sheet's own table those are two buttons (CLOSE GRIPPER and BACK); the two 3/16 in holes are 32 and 33, the strip screws that hold the clear cover.
+
+## Purchase Log
+
 The project's purchase log is [2026-12-11-bom.xlsx](2026-12-11-bom.xlsx)
 (received 2026-12-11 as `bom.xlsx`): every part bought from 2026-09-15
 to 2026-12-07, for the whole exhibit, with the date it was asked for and
@@ -57,4 +71,6 @@ shielding from Aircraft Spruce, the lidar from RobotShop, and the M5
 screws whose invoice link was taken out. The other values are as
 received; only the running total is rounded to the cent.
 
-The enclosure's CAD model is in [cad](../cad/).
+## CAD
+
+The enclosure's and the control panel box's CAD models are in [cad](../cad/).
