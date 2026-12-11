@@ -36,6 +36,10 @@ whole exhibit, with the date it was asked for and last updated, how many,
 its link, its cost, whether it had arrived, and the running total. Two
 things were taken out before it was added here: the column saying who
 bought each part, and one link to an order's invoice (row 134, 175 M5
-screws). Rows bought in a shop say `receipt` instead of a link.
+screws). Rows bought in a shop say `receipt` instead of a link. Its
+layout was then made easier to read: column widths, dates as
+2026-10-02, costs in dollars, each link shown by its shop's name (and
+the Amazon product number), the header row frozen, with filters. The
+values are as received; only the running total is rounded to the cent.
 
 The enclosure's CAD model is in [cad](../cad/).
