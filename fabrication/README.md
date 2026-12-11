@@ -43,7 +43,7 @@ shown by its shop's name, the header row frozen, with filters. A column
 was added, **Shop's Part Number**: the shop's own number for the part,
 taken from its link (Amazon's ASIN, Home Depot's item number, and
 Adafruit's, eBay's, Ace Hardware's and Target's), for 121 of the 127
-rows with a link. The other values are as received; only the running
+rows with a link; the other 38 rows say `unknown`. The other values are as received; only the running
 total is rounded to the cent.
 
 The enclosure's CAD model is in [cad](../cad/).
