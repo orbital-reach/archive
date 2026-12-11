@@ -28,6 +28,14 @@ to the cutter at 100%.
 | `5_poster` | The printed top: `..._19x15.pdf` to print at actual size, `.pptx` to change its labels, and a picture of it |
 | `6_pi_shelf` | The 3D printed shelf for the panel's Raspberry Pi 3 B+ (`.stl`, in millimetres, and `.step`) |
 | `7_3d_model` | The whole box as a 22-part model (`.step`, in millimetres), a SolidWorks macro that rebuilds its parts and assembly (`.bas`), a picture, and a `README.txt` saying which sizes are exact and which were estimated from a photo |
-| `8_parts_list` | The panel's controls, with prices and where they were bought (`.xlsx`) |
+| `8_parts_list` | The panel's controls, with prices and where they were bought (`.xlsx`). Five of its links (the key switch, the toggles and their covers, the lit buttons and the indicator lights) are not the ones in the purchase log below, which holds what was bought |
+
+The project's purchase log is [2026-12-11-bom.xlsx](2026-12-11-bom.xlsx) (received 2026-12-11 as
+`bom.xlsx`): every part bought from 2026-09-15 to 2026-12-07, for the
+whole exhibit, with the date it was asked for and last updated, how many,
+its link, its cost, whether it had arrived, and the running total. Two
+things were taken out before it was added here: the column saying who
+bought each part, and one link to an order's invoice (row 134, 175 M5
+screws). Rows bought in a shop say `receipt` instead of a link.
 
 The enclosure's CAD model is in [cad](../cad/).
