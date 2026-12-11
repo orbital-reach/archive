@@ -12,4 +12,22 @@ The team's guides to building things are with their other guides, in
 - [enclosure-instructions.pdf](../guides/2026-12-11-enclosure-instructions.pdf):
   how the enclosure's frame and walls go together, and how to take it apart
 
+The control panel's build files, which the build guide names, are in
+[2026-12-11-control-panel-build-files](2026-12-11-control-panel-build-files/),
+as the team handed them over (`Orbital_Reach_Build_Files.zip`, its files
+dated 2026-12-06 and the parts list 2026-12-07; received 2026-12-11). The
+laser-cut files are in inches, with cut lines in red hairline; send them
+to the cutter at 100%.
+
+| Folder | What it holds |
+|---|---|
+| `1_walls` | The box's four walls on one 24 x 16 in board (`.svg`, `.dxf`), and the 80 mm fan hole with its four screw holes, alone and placed for a 32 x 18 in bed |
+| `2_panel` | The panel top, 19 x 15 in with every control's hole (`.svg`, `.dxf`), placed for 24 x 18 and 32 x 18 in beds too; and as a 3D model (`.step`) with the two screw holes through the clear cover |
+| `3_rails` | The two rails the circuit boards sit on, and three 2 x 4 in slabs, on one 24 x 16 in board |
+| `4_acrylic` | The clear cover over the panel, cut from 3 mm cast acrylic, its cut-outs fitting round the controls |
+| `5_poster` | The printed top: `..._19x15.pdf` to print at actual size, `.pptx` to change its labels, and a picture of it |
+| `6_pi_shelf` | The 3D printed shelf for the panel's Raspberry Pi 3 B+ (`.stl`, in millimetres, and `.step`) |
+| `7_3d_model` | The whole box as a 22-part model (`.step`, in millimetres), a SolidWorks macro that rebuilds its parts and assembly (`.bas`), a picture, and a `README.txt` saying which sizes are exact and which were estimated from a photo |
+| `8_parts_list` | The panel's controls, with prices and where they were bought (`.xlsx`) |
+
 The enclosure's CAD model is in [cad](../cad/).
