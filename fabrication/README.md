@@ -45,12 +45,16 @@ say `Home Depot (receipt)` where the others have a link.
 A column was added, **Shop's Part Number**: the shop's own number for
 the part. For 121 of the 127 rows with a link it is taken from the link
 (Amazon's ASIN, Home Depot's item number, and Adafruit's, eBay's, Ace
-Hardware's and Target's). Five receipt rows have a Home Depot number
-matched by the receipt's words and the nearest price on Home Depot's
-site (search results, 2026-12-11), not read from the receipt: `likely`
+Hardware's and Target's). The 31 receipt rows, and the corner braces,
+whose link is a Home Depot search, have the Home Depot number of a
+product near in name and price, found on Home Depot's site (search
+results, 2026-12-11), not read from a receipt or an order: `likely`
 where the listed price was the price paid, `closest` where it was only
-the nearest. Each of those cells has a comment naming the product and
-its listed price. The other 33 rows say `unknown`. The other values are
-as received; only the running total is rounded to the cent.
+near, and for a few rows far from it. Each of those cells has a comment
+naming the product and its listed price. The other 6 rows say
+`unknown`: the arm and its two grippers from Elephant Robotics, the
+shielding from Aircraft Spruce, the lidar from RobotShop, and the M5
+screws whose invoice link was taken out. The other values are as
+received; only the running total is rounded to the cent.
 
 The enclosure's CAD model is in [cad](../cad/).
