@@ -26,6 +26,7 @@ Each folder's README lists its files.
 | [network](network/) | The exhibit's network: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
 | [payloads-and-backdrops](payloads-and-backdrops/) | What goes inside the enclosure: the team's guides to the payloads and to the backdrop posters, and its catalog of 3D printed models |
 | [project](project/) | The project as a whole: its purchase log, a record of its use of AI, ideas for future projects, and the rest of a team member's course folder |
+| [to-remove](to-remove/) | Files to be taken out of the archive, kept there until then, each with why |
 
 ## Drawings
 
