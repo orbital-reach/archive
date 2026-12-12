@@ -12,6 +12,12 @@ nothing installed. The `.kicad_*` files open in KiCad 7 or newer.
 The network (addresses, cables, Wi-Fi, where the passwords are) is in its
 own folder: [network](../network/).
 
+## Enclosure Wiring in One File
+
+| File | What it shows | Kept up to date in |
+|---|---|---|
+| [enclosure-wiring.pdf](2026-12-11-enclosure-wiring.pdf) | The enclosure's wiring in one PDF of 10 pages, for the project's final report: power distribution, the network and USB cables, the arm's cords, the flashlight board and the room lights, each with its drawing and connection tables. Made from the manual's Hardware pages as they stood at manual commit `e648a55`. The control panel is not in it | not kept up to date: where it differs from the manual's pages, the manual is newer |
+
 ## Enclosure Power
 
 | File | What it shows | Kept up to date in |
