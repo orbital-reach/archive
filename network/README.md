@@ -11,7 +11,7 @@ page, are the newer ones.
 **No password is written here, and none should be.** See
 [Passwords](#passwords), below.
 
-![The router in the middle, with the station computer, the camera computer and the arm's computer cabled to it. The control panel's computer is cabled to the station computer instead. The three smart plugs and the lights board are on the router's Wi-Fi. The flashlight board is on USB, on the arm.](2026-12-06-network.svg)
+![The router in the middle, with the station computer, the camera computer and the arm's computer cabled to it. The control panel's computer is cabled to the station computer instead. The three smart plugs and the lights board are on the router's Wi-Fi. By USB: the game controller, keyboard and mouse into the station computer; the cameras' USB hub into the camera computer, with the four corner cameras in the hub; and the arm's USB strip into the arm, with the wrist and overhead cameras, the flashlight board and the lidar in the strip.](2026-12-11-network.svg)
 
 ## The Router
 
@@ -75,4 +75,4 @@ settings"), which holds no values.
 - The control panel's computer: `docs/control-panel.md` (section 14, "The
   board and the cable")
 - The drawing: the teachers' manual's
-  `docs/hardware/images/network.svg`, last changed 2026-12-06
+  `docs/hardware/images/network.svg`, last changed 2026-12-11
