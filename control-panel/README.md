@@ -42,8 +42,9 @@ the strip screws that hold the clear cover.
 
 [box/2026-12-11-build-files](box/2026-12-11-build-files/) holds the box's
 build files, which the build guide (below) names, as the team handed them
-over (`Orbital_Reach_Build_Files.zip`, its files dated 2026-12-06 and the
-parts list 2026-12-07; received 2026-12-11). The laser-cut files are in
+over (`Orbital_Reach_Build_Files.zip`, its files dated 2026-12-06; received
+2026-12-11), but for its parts list, which a later edition replaced
+(`8_parts_list`, below). The laser-cut files are in
 inches, with cut lines in red hairline; send them to the cutter at 100%.
 The zip's three preview pictures (of the poster, of the flat panel and of
 the box) are not kept: the poster's PDF and the drawings above show the
@@ -58,7 +59,7 @@ same.
 | `5_poster` | The printed top: `..._19x15.pdf` to print at actual size, and `.pptx` to change its labels |
 | `6_pi_shelf` | The 3D printed shelf for the panel's Raspberry Pi 3 B+ (`.stl`, in millimetres, and `.step`) |
 | `7_3d_model` | The whole box as a 22-part model (`.step`, in millimetres), a SolidWorks macro that rebuilds its parts and assembly (`.bas`), and a `README.txt` saying which sizes are exact and which were estimated from a photo |
-| `8_parts_list` | The panel's controls, with prices and where they were bought (`.xlsx`). Five of its links (the key switch, the toggles and their covers, the lit buttons and the indicator lights) are not the ones in the project's purchase log, in [project](../project/), which holds what was bought |
+| `8_parts_list` | The panel's parts list (`.xlsx`), the team's edition of the evening of 2026-12-11, which replaced the zip's of 2026-12-07: each control with a part number (CP-01 to CP-11), its Amazon number, price, link and what it is for; the box's materials and hardware (CM-01 to CM-12), without prices; and on a second tab the box's twelve made parts (CM-101 to CM-112), each with how it is made, its file in these folders where it has one, and its sheet of the mechanical drawings above. Five of its links (the key switch, the toggles and their covers, the lit buttons and the indicator lights) are not the ones in the project's purchase log, in [project](../project/), which holds what was bought |
 
 [box/cad](box/cad/) holds the box in SolidWorks: open
 `Orbital_Reach_Control_Box.SLDASM`. Its 22 parts: the walls, the panel,

@@ -4,9 +4,11 @@ Records of the project as a whole, not of one part of the exhibit.
 
 | File | What it is |
 |---|---|
+| [final-report.pdf](2026-12-11-final-report.pdf) | The team's final report for the course ME 4182, 139 pages, kept as it was received: the customer's needs, the concepts and how one was chosen, the design of the control panel, desk, enclosure and tools, the analysis and the prototypes, the control panel tried by Nickajack students, and the exhibit as installed. Its appendices: the morph chart, pictures of the station's screens, concept sketches, the budget and parts list, and the FMEA |
 | [purchase-log.xlsx](2026-12-11-purchase-log.xlsx) | The project's purchase log (below) |
 | [ai-usage-record.md](2026-12-09-ai-usage-record.md) | A record of the project's use of AI, day by day, from the git history |
-| [brainstorming-for-future-projects.docx](2026-12-10-brainstorming-for-future-projects.docx) | A team member's ideas for future projects: more tools for the arm, Elephant Robotics' AI kit, the trailer's wiring, lights and speakers, its cockpit's control panel, a telescope in the dark room, and a second enclosure with a Mars rover |
+| [brainstorming-for-future-projects.docx](2026-12-11-brainstorming-for-future-projects.docx) | A team member's ideas for future projects: more tools for the arm, Elephant Robotics' AI kit, a printed circuit board for the control panel, a clear outer wall to look in through, the trailer's wiring, lights and speakers (and a sound system it may once have had), its cockpit's control panel, a telescope in the dark room or outside, a second enclosure with a Mars rover, screens in the airlock, a glovebox sized for children with a port to the outside, and a robot to bring things in from outside. Its edition of the evening of 2026-12-11, which replaced that of 2026-12-10 |
+| [lesson-plan-ideas.docx](2026-12-11-lesson-plan-ideas.docx) | A team member's ideas for lessons with the exhibit, most from the station's missions: stacking coloured cubes in order, putting the planets in order from the Sun, a Mars sample return and a comet catcher with a 3D printed rover, an astronaut rescue, the bubble of radio broadcasts round the Earth heard through QR codes, and QR codes on the payloads linking to pictures of the real things |
 | [me4783-other-parts](me4783-other-parts/) | The rest of a team member's working folder for the ME 4783 course (below) |
 
 ## Purchase Log

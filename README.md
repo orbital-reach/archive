@@ -18,14 +18,14 @@ Each folder's README lists its files.
 
 | Folder | What it holds |
 |---|---|
-| [enclosure](enclosure/) | The enclosure the arm works in: its power from the wall, its lights, drawings of its frame and lid, its SolidWorks model, and the team's guide to putting it together and taking it apart |
+| [enclosure](enclosure/) | The enclosure the arm works in: its power from the wall, its lights, drawings of its frame, lid, floor and walls with its parts list, its SolidWorks model, and the team's guide to putting it together and taking it apart |
 | [arm](arm/) | The robot arm: what plugs into it, the flashlight board on it, the 3D printed plate on its end with that plate's CAD, and a bench test of the magnet |
 | [control-panel](control-panel/) | The control panel: its wiring, its schematic (and the builders' own drawings of it), its top, its wooden box (drawings, build files, CAD), the circuit board drawn for it, the team's build and repair guides, and early designs |
 | [control-station](control-station/) | The student desk: its power, the cables into the station computer, the game controller, and early designs of the desk |
 | [computers](computers/) | The exhibit's three computers, each socket and its cord |
 | [network](network/) | The exhibit's network: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
 | [payloads-and-backdrops](payloads-and-backdrops/) | What goes inside the enclosure: the team's guides to the payloads and to the backdrop posters, and its catalog of 3D printed models |
-| [project](project/) | The project as a whole: its purchase log, a record of its use of AI, ideas for future projects, and the rest of a team member's course folder |
+| [project](project/) | The project as a whole: the team's final report, its purchase log, a record of its use of AI, ideas for future projects and for lessons, and the rest of a team member's course folder |
 | [to-remove](to-remove/) | Files to be taken out of the archive, kept there until then, each with why |
 
 ## Drawings
