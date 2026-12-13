@@ -26,7 +26,7 @@ filters. The 31 rows typed in from receipts, all bought at Home Depot,
 say `Home Depot (receipt)` where the others have a link.
 
 A column was added, **Shop's Part Number**: the shop's own number for
-the part. For 121 of the 127 rows with a link it is taken from the link
+the part. For 124 of the 130 rows with a link it is taken from the link
 (Amazon's ASIN, Home Depot's item number, and Adafruit's, eBay's, Ace
 Hardware's and Target's). The 31 receipt rows, and the corner braces,
 whose link is a Home Depot search, have the Home Depot number of a
@@ -39,6 +39,21 @@ naming the product and its listed price. The other 6 rows say
 shielding from Aircraft Spruce, the lidar from RobotShop, and the M5
 screws whose invoice link was taken out. The other values are as
 received; only the running total is rounded to the cent.
+
+**Three rows were added on 2026-12-13**, at the end: an H-bridge motor
+driver ($6.49), an STM32 microcontroller board ($37.21) and an enclosure
+fan ($9.99), one of each, from Amazon. They come from the team's own copy
+of the log (`2026-12-11-bom (3).xlsx`, saved 2026-12-11 at 22:14, in its
+*Draft Submission Documentation*), which has no dates, so their date cells
+are empty. Their part numbers are the Amazon numbers (ASINs) in that
+copy's links, where its own column gives `L289N`, `Nudelo-L479RG` and
+`SCCCF: 744933534620`; their links are cut to the product page. An
+earlier print of that copy (`III.a.v.pdf`, 18:12 the same day) gives the
+STM32 board a quantity of 5; the copy itself, and the final report's
+Appendix D, give 1, which is used here. The running total now ends at
+$4,590.41. The team's copy is not kept: its running total counts one of
+the two cameras on row 5 and the other on row 14, and adds $21.21 for
+each of the three new rows whatever its cost, to end at $4,600.35.
 
 The control panel's own parts list, with the shops its builders chose, is
 in the panel's build files, in [control-panel](../control-panel/).
