@@ -1,13 +1,6 @@
 # Miscellaneous CAD
 
-Miscellaneous CAD from a team member's working folder for the ME 4783
-course, received 2026-12-11, as SolidWorks parts with STLs of several.
-The rest of that folder is in the folder of the part each piece is for:
-the arm's end plate, its electronics box and the gripper test boxes in
-[enclosure/arm](../enclosure/arm/), the ceiling camera mount in
-[enclosure](../enclosure/), the control panel's early designs in
-[control-station/control-panel](../control-station/control-panel/), and
-the desk's in [control-station](../control-station/).
+SolidWorks parts, with STLs of some.
 
 | File | What it is |
 |---|---|
