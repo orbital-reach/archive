@@ -49,10 +49,10 @@ actual size for checking parts against (all three dated 2026-10-26), and
 its KiCad files (`kicad`, dated 2026-10-28). Also
 `earlier-kicad-project`, a KiCad project from a team member's course
 folder, dated 2026-10-26: one input chip on its schematic, and an empty
-board. **As of 2026-12-09 the notes record no board made from it**, and
-the team's ideas for future projects list a circuit board for the panel
-as still to do ([future-ideas](../../future-ideas/)). The panel as built
-is the one in the schematic above. Kept up to date in the code
+board. **No board was made from it**: a circuit board for the panel is
+one of the team's ideas for future projects
+([future-ideas](../../future-ideas/)). The panel as built is the one in
+the schematic above. Kept up to date in the code
 repository, `pcb/` and `docs/control-panel-pcb.md`.
 
 ## Top

@@ -1,14 +1,15 @@
 # Enclosure
 
 The enclosure the arm works in, and everything in it: its structure (frame,
-walls, lid, floor), its power and lights, the arm, and the payloads and
-backdrop posters of the missions.
+walls, lid, floor), its power and lights, the mount its cameras attach to,
+the arm, and the payloads and backdrop posters of the missions.
 
 | Folder | What it holds |
 |---|---|
 | [structure](structure/) | The frame, walls, lid and floor: the team's drawings of each part, with the parts list; the SolidWorks model; and the team's guide to putting it together and taking it apart ([below](#structure)) |
 | [power-and-lights](power-and-lights/) | Power from the wall, and the room lights ([below](#power-and-lights)) |
-| [arm](arm/) | The robot arm: what plugs into it, the flashlight board on it, the 3D printed plate on its end with that plate's CAD, and a bench test of the magnet. Its own README lists its files |
+| [ceiling-camera-mount](ceiling-camera-mount/) | The mount the cameras attach to on the enclosure's roof, in SolidWorks ([below](#ceiling-camera-mount)) |
+| [arm](arm/) | The robot arm: what plugs into it, the flashlight board on it, the 3D printed plate on its end with that plate's CAD, the box the electronics of its tools live in, the boxes printed to test the gripper, and a bench test of the magnet. Its own README lists its files |
 | [payloads-and-backdrops](payloads-and-backdrops/) | The team's guides to the payloads and to the backdrop posters, and its catalog of 3D printed models ([below](#payloads-and-backdrops)) |
 
 The router and the smart plugs sit in the enclosure's lower level; where
@@ -72,6 +73,16 @@ when it was downloaded again, that evening and on 2026-12-13.
 |---|---|---|
 | [power-distribution.svg](power-and-lights/power-distribution.svg) | Power from the wall, through the relay that the emergency stop cuts, to the surge protector in the enclosure; the router and the three smart plugs on it, and what each plug powers | the manual, [Power and Network](https://orbital-reach.github.io/manual/hardware/power-and-network.html) |
 | [room-lights-wiring.svg](power-and-lights/room-lights-wiring.svg) | The lights board, its MAX485, the two lighting decoders and the LED strips on the enclosure's ceiling and floor | the manual, [Room Lights Wiring](https://orbital-reach.github.io/manual/hardware/room-lights-wiring.html) |
+
+## Ceiling Camera Mount
+
+[ceiling-camera-mount](ceiling-camera-mount/) holds the mount the cameras
+attach to on the enclosure's roof, in SolidWorks, with an STL of each
+part: the base, in three parts (`base-top_v1`, `base-mid_v1`,
+`base-bot_v1`), the latch arm (`latch-arm_v1`) and, in `add/`, a camera
+back (`uno-cam-back_v1`). Its two assemblies are `mnt-assem_v1` and
+`mnt-assem_v2`. From a team member's working folder for the ME 4783
+course, received 2026-12-11.
 
 ## Payloads and Backdrops
 

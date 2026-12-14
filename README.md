@@ -20,12 +20,12 @@ Each folder's README lists its files.
 
 | Folder | What it holds |
 |---|---|
-| [enclosure](enclosure/) | The enclosure and everything in it: its frame, walls, lid and floor (drawings, CAD, the team's guide), its power and lights, [the arm](enclosure/arm/) (its cords, its flashlight board, the plate on its end), and the payloads and backdrop posters |
+| [enclosure](enclosure/) | The enclosure and everything in it: its frame, walls, lid and floor (drawings, CAD, the team's guide), its power and lights, the mount the cameras attach to on its roof, [the arm](enclosure/arm/) (its cords, its flashlight board, the plate on its end, the box its tools' electronics live in), and the payloads and backdrop posters |
 | [control-station](control-station/) | The student desk and everything on it: its power and cables, the game controller, early designs of the desk, and [the control panel](control-station/control-panel/) (its electronics, its wooden box, the team's build and repair guides) |
 | [computers-and-network](computers-and-network/) | The exhibit's three computers, each socket and its cord, and the network that joins them: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
 | [reports-and-logs](reports-and-logs/) | The team's final report, the purchase log of every part bought, and a record of the project's use of AI |
 | [future-ideas](future-ideas/) | A team member's ideas for future projects, and for lessons with the exhibit |
-| [unsorted-cad](unsorted-cad/) | CAD files from a team member's course folder whose use is not recorded, so which part of the exhibit they belong to is not known |
+| [miscellaneous-cad](miscellaneous-cad/) | Miscellaneous CAD from a team member's course folder: small boxes, a plate, a floor mount and test prints |
 | [to-remove](to-remove/) | Files to be taken out of the archive, kept there until then, each with why |
 
 ## Drawings
