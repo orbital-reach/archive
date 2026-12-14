@@ -12,20 +12,20 @@ exhibit's programs are in
 
 ## What Is in It
 
-One folder for each part of the exhibit, holding everything about that
-part: its drawings, its CAD, its build files and the team's guides to it.
+The exhibit has two halves, each with a folder holding everything that is
+part of it: the **enclosure** the arm works in, and the **control
+station** the students fly it from. The computers and the network join the
+two, and have a folder of their own. The rest is the project's records.
 Each folder's README lists its files.
 
 | Folder | What it holds |
 |---|---|
-| [enclosure](enclosure/) | The enclosure the arm works in: its power from the wall, its lights, drawings of its frame, lid, floor and walls with its parts list, its SolidWorks model, and the team's guide to putting it together and taking it apart |
-| [arm](arm/) | The robot arm: what plugs into it, the flashlight board on it, the 3D printed plate on its end with that plate's CAD, and a bench test of the magnet |
-| [control-panel](control-panel/) | The control panel: its wiring, its schematic (and the builders' own drawings of it), its top, its wooden box (drawings, build files, CAD), the circuit board drawn for it, the team's build and repair guides, and early designs |
-| [control-station](control-station/) | The student desk: its power, the cables into the station computer, the game controller, and early designs of the desk |
-| [computers](computers/) | The exhibit's three computers, each socket and its cord |
-| [network](network/) | The exhibit's network: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
-| [payloads-and-backdrops](payloads-and-backdrops/) | What goes inside the enclosure: the team's guides to the payloads and to the backdrop posters, and its catalog of 3D printed models |
-| [project](project/) | The project as a whole: the team's final report, its purchase log, a record of its use of AI, ideas for future projects and for lessons, and the rest of a team member's course folder |
+| [enclosure](enclosure/) | The enclosure and everything in it: its frame, walls, lid and floor (drawings, CAD, the team's guide), its power and lights, [the arm](enclosure/arm/) (its cords, its flashlight board, the plate on its end), and the payloads and backdrop posters |
+| [control-station](control-station/) | The student desk and everything on it: its power and cables, the game controller, early designs of the desk, and [the control panel](control-station/control-panel/) (its electronics, its wooden box, the team's build and repair guides) |
+| [computers-and-network](computers-and-network/) | The exhibit's three computers, each socket and its cord, and the network that joins them: each device's address and cable, the Wi-Fi's name, and where the passwords are kept |
+| [reports-and-logs](reports-and-logs/) | The team's final report, the purchase log of every part bought, and a record of the project's use of AI |
+| [future-ideas](future-ideas/) | A team member's ideas for future projects, and for lessons with the exhibit |
+| [unsorted-cad](unsorted-cad/) | CAD files from a team member's course folder whose use is not recorded, so which part of the exhibit they belong to is not known |
 | [to-remove](to-remove/) | Files to be taken out of the archive, kept there until then, each with why |
 
 ## Drawings
@@ -35,11 +35,10 @@ KiCad project, a SolidWorks drawing, a PowerPoint file), the source is
 kept beside it, in the same folder; no second picture of the same drawing
 is.
 
-Most wiring and layout drawings are copies of the teachers' manual's,
-each named with the date it was last changed there. **Where one differs
-from the manual, the manual is newer**: its drawings are the ones kept up
-to date. Each folder's README says where each of its drawings is kept up
-to date.
+Most wiring and layout drawings are copies of the teachers' manual's.
+**Where one differs from the manual, the manual is newer**: its drawings
+are the ones kept up to date. Each folder's README says where each of its
+drawings is kept up to date.
 
 The drawings that open in a browser (`.svg`, `.png`, `.jpg`, `.pdf`) need
 nothing installed. `.kicad_*` files open in KiCad 7 or newer;
@@ -51,11 +50,11 @@ kept in its folder.
 ## Guides
 
 The team's guides for teachers, handed over on 2026-12-11, are each in the
-folder of what they are about. Each guide's file name starts with the date
-the guide gives itself, or, where it gives none, the date its PDF was
-made. **The teachers' manual holds what in them is still true**, kept up
-to date and checked against the exhibit as it is. Where a guide and the
-manual differ, go by the manual.
+folder of what they are about, and that folder's README gives each
+guide's date: the date the guide gives itself, or, where it gives none,
+the date its PDF was made. **The teachers' manual holds what in them is
+still true**, kept up to date and checked against the exhibit as it is.
+Where a guide and the manual differ, go by the manual.
 
 Not kept here, because their makers publish them: the datasheets of the
 camera, the lidar and the arm, and the camera maker's own 3D model of the
@@ -64,15 +63,18 @@ camera (`B0385.STEP`).
 ## Adding Files
 
 - **Put each file in the folder of the part it is about**, and add a line
-  for it to that folder's README. A file about the whole project goes in
-  [project](project/).
-- **Name each file with its date first**, then what it is, so the list
-  sorts by date: `2026-10-15-midterm-report.pdf`. CAD files keep the
-  names they were made with (above), in a folder of their own.
+  for it to the README that lists that folder. Something in or on the
+  enclosure goes in [enclosure](enclosure/); something at the student
+  desk, in [control-station](control-station/).
+- **Name each file by what it is, with no date**, such as
+  `midterm-report.pdf`. When it was made or received goes in its README
+  line, where that matters; git records when it was added. CAD files keep
+  the names they were made with (above), in a folder of their own, and so
+  do the files a team's guide names.
 - **Never add a second copy of a drawing.** A newer version replaces the
-  old file, under its new date: git keeps the old one in its history. The
-  same drawing in another format, or a picture of a drawing already here,
-  is not added beside it.
+  old file, under the same name: git keeps the old one in its history.
+  The same drawing in another format, or a picture of a drawing already
+  here, is not added beside it.
 - **Up to 25 MB:** on GitHub's website, open the folder, then **Add file**,
   **Upload files**.
 - **25 MB to 50 MB:** with git on a computer. GitHub's website refuses

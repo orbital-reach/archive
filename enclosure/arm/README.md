@@ -1,15 +1,16 @@
 # Arm
 
-The robot arm (a myCobot 280 JN): what plugs into it, the flashlight board
-on it, the 3D printed plate on its end, and a bench test of the magnet.
+The robot arm (a myCobot 280 JN), in the [enclosure](../): what plugs into
+it, the flashlight board on it, the 3D printed plate on its end, and a
+bench test of the magnet.
 
 ## Drawings
 
 | File | What it shows | Kept up to date in |
 |---|---|---|
-| [arm-cords.svg](2026-12-01-arm-cords.svg) | What plugs into the arm's base, and into its USB strip | the manual, [Arm Cords](https://orbital-reach.github.io/manual/hardware/arm-cords.html) |
-| [flashlight-board-wiring.svg](2026-12-09-flashlight-board-wiring.svg) | The flashlight board (an ESP32): the flashlight, the door switch, the motion sensor and the magnet's driver | the manual, [Flashlight Board Wiring](https://orbital-reach.github.io/manual/hardware/flashlight-board-wiring.html) |
-| [flashlight-switch.svg](2026-12-06-flashlight-switch.svg) | The transistor that switches the flashlight | the same page |
+| [arm-cords.svg](arm-cords.svg) | What plugs into the arm's base, and into its USB strip | the manual, [Arm Cords](https://orbital-reach.github.io/manual/hardware/arm-cords.html) |
+| [flashlight-board-wiring.svg](flashlight-board-wiring.svg) | The flashlight board (an ESP32): the flashlight, the door switch, the motion sensor and the magnet's driver | the manual, [Flashlight Board Wiring](https://orbital-reach.github.io/manual/hardware/flashlight-board-wiring.html) |
+| [flashlight-switch.svg](flashlight-switch.svg) | The transistor that switches the flashlight | the same page |
 
 ## End Plate
 
@@ -48,4 +49,4 @@ STLs in `end-plate/cad` are the same parts.
 
 | Folder | What it is |
 |---|---|
-| [2026-10-02-arm-bench-test](2026-10-02-arm-bench-test/) | The arm's magnet bench test: its instructions (`README.txt`), as they were on the USB stick it ran from, and two logs it wrote. The dates in the logs' names are the arm's clock, which was wrong. The program is the code repository's `scripts/mycobot_bench.py`, and the write-up its `docs/mycobot-hardware.md`, section 11 |
+| [magnet-bench-test](magnet-bench-test/) | The arm's magnet bench test of 2026-10-02: its instructions (`README.txt`), as they were on the USB stick it ran from, and two logs it wrote. The dates in the logs' names are the arm's clock, which was wrong. The program is the code repository's `scripts/mycobot_bench.py`, and the write-up its `docs/mycobot-hardware.md`, section 11 |

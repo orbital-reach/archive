@@ -1,7 +1,24 @@
-# Network
+# Computers and Network
 
-The exhibit's own network: what is on it, at which address, and by which
-cable. Written on 2026-12-09 from the notes in
+The exhibit's three computers, each drawn with its sockets and the cord
+in each, and the exhibit's own network that joins them to each other and
+to the rest: what is on it, at which address, and by which cable.
+
+## Computers
+
+| File | What it shows | Kept up to date in |
+|---|---|---|
+| [camera-computer.svg](camera-computer.svg) | The camera computer (a Raspberry Pi 4 B) from above, each socket and its cord | the manual, [Camera Computer Replacement](https://orbital-reach.github.io/manual/maintain/replace-the-camera-computer.html) |
+| [control-panel-computer.svg](control-panel-computer.svg) | The control panel's computer (a Raspberry Pi 3 B+) from above, each socket and its cord | the manual, [Control Panel Computer Replacement](https://orbital-reach.github.io/manual/maintain/replace-the-panel-computer.html) |
+| [station-computer-sockets.svg](station-computer-sockets.svg) | The station computer's sockets by shape, each with its cord | the manual, [Station Computer Replacement](https://orbital-reach.github.io/manual/maintain/replace-the-station-computer.html) |
+
+The cables into the station computer from the rest of the student desk
+are drawn in [control-station](../control-station/); the control panel's
+own wiring, in its folder there.
+
+## Network
+
+Written on 2026-12-09 from the notes in
 [orbital-reach/code](https://github.com/orbital-reach/code), as they stood
 that day. If the exhibit has changed since, those notes, and the
 teachers' manual's
@@ -11,9 +28,9 @@ page, are the newer ones.
 **No password is written here, and none should be.** See
 [Passwords](#passwords), below.
 
-![The router in the middle, with the station computer, the camera computer and the arm's computer cabled to it. The control panel's computer is cabled to the station computer instead. The three smart plugs and the lights board are on the router's Wi-Fi. By USB: the game controller, keyboard and mouse into the station computer; the cameras' USB hub into the camera computer, with the four corner cameras in the hub; and the arm's USB strip into the arm, with the wrist and overhead cameras, the flashlight board and the lidar in the strip.](2026-12-11-network.svg)
+![The router in the middle, with the station computer, the camera computer and the arm's computer cabled to it. The control panel's computer is cabled to the station computer instead. The three smart plugs and the lights board are on the router's Wi-Fi. By USB: the game controller, keyboard and mouse into the station computer; the cameras' USB hub into the camera computer, with the four corner cameras in the hub; and the arm's USB strip into the arm, with the wrist and overhead cameras, the flashlight board and the lidar in the strip.](network.svg)
 
-## The Router
+### The Router
 
 A **TP-Link Archer**, in the enclosure's lower level. It has **no
 internet**: its internet port stays empty, and nothing at the exhibit
@@ -28,7 +45,7 @@ needs any.
 | 5 GHz Wi-Fi, and the guest network | off |
 | Address reservation | the lights board (named `led-strips` in the router's list) at `192.168.0.180` |
 
-## Addresses
+### Addresses
 
 | Device | Address | Cable or Wi-Fi | Where the address comes from |
 |---|---|---|---|
@@ -49,7 +66,7 @@ The station computer and the camera computer talk over ROS 2 on one ROS
 domain; the station computer keeps its number in
 `~/.config/arm_station/ros.env`.
 
-## Passwords { #passwords }
+### Passwords
 
 Every password (the computers', the router's, the Wi-Fi's, the GitHub and
 email accounts') is in **the exhibit's password list**, a private
@@ -65,7 +82,7 @@ The full router settings, for setting up a new router, are in that list
 too, and in the code repository's `docs/password-list.md` ("Router
 settings"), which holds no values.
 
-## Where This Came From
+### Where This Came From
 
 - The router's settings and the addresses: `docs/password-list.md`
   ("Router settings") and `docs/station-computer-replacement.md`
